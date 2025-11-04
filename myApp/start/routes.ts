@@ -11,6 +11,6 @@ import router from '@adonisjs/core/services/router'
 
 router.get('/', async () => {
   return {
-    hello: 'world',
+    message: 'O que é a vida? Uma pergunta sem resposta.',
   }
 })
